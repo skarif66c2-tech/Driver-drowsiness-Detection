@@ -33,7 +33,6 @@ DriverDrowsiness/
 ├─ README.md               # Project documentation
 ├─ LICENSE                 # MIT license
 ├─ .gitignore              # Git ignore rules
-├─ SCREENSHOTS.docx        # Optional demo screenshots/documentation
 └─ .github/                # Optional GitHub metadata (if added later)
 ```
 
